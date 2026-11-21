@@ -11,7 +11,7 @@ can:
 - check the setup of the program and the setup checklist;
 - read the settings of each settings tab, the affiliate groups, the product commissions, the linked stores and the
   headless storefront;
-- change the Email settings, Email design, Signup, Referral, Dashboard, Translations and Klaviyo settings, the group automation flow, the
+- change the minimum payout, the Email settings, Email design, Signup, Referral, Dashboard, Translations and Klaviyo settings, the group automation flow, the
   affiliate groups, the product commissions, the linked stores and the headless storefront, after you confirm;
 - approve, reject, suspend or reactivate affiliates, after you confirm;
 - prepare a referral assignment or a new affiliate, which you save in the Simple Affiliate admin.
@@ -74,8 +74,9 @@ Simple Affiliate admin, filled in, and you review and save it there.
 
 ## No money moves from Claude
 
-Claude cannot pay an affiliate, start a payout or change the payout settings. It shows what you owe and the payout
-settings, and you make the payouts in the Simple Affiliate admin.
+Claude cannot pay an affiliate, start a payout or change the payout methods. It shows what you owe and the payout
+settings, and you make the payouts in the Simple Affiliate admin. Of the payout settings, Claude can change only the
+minimum payout, after you confirm.
 
 ## Where the Confirm card shows
 

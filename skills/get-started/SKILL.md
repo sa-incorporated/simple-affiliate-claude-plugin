@@ -23,7 +23,7 @@ payouts. The connector acts as the staff member who connected it, on one store o
    - "What do I owe my affiliates, and who can't be paid?"
    - "Raise the commission of the VIP group to 15%."
 4. Explain in two sentences. First: each change in Simple Affiliate happens only after they click Confirm in the card
-   that appears. Second: Claude does not pay affiliates or change the payout settings, and
+   that appears. Second: Claude does not pay affiliates or change the payout methods, and
    it prepares a new affiliate or a referral as a link that they save in the Simple Affiliate admin.
 
 Keep it short. If the user added the plugin in the middle of a task, continue that task in the same conversation.

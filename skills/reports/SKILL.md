@@ -27,5 +27,6 @@ with their currency. Do not add, convert or estimate amounts, and do not add the
 4. **Answer.** Give the totals as the report returns them. Name the top rows that the question is about, and say when
    a result has no rows.
 
-When a tool says that the plan of the store does not include it, or that it is not available, tell the user, and do
-not give figures from another report in its place. No tool starts a payout: the user makes payouts in the Simple Affiliate admin.
+When a tool says that the plan of the store does not include it, tell the user, and do not give figures from another
+report in its place. A store that does not have the Products sold, Link tracking and Payouts reports yet does not list
+their tools: then tell the user that the store does not have that report yet, with the same rule. No tool starts a payout: the user makes payouts in the Simple Affiliate admin.

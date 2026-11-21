@@ -29,6 +29,9 @@ effect for this store and what it needs.
 2. **Make the preview.** Call the tool of the change with only the settings that the user asks to change:
    - a settings tab: `update_email_settings`, `update_signup_settings`, `update_referral_settings`,
      `update_dashboard_settings`, `update_translation_settings` or `update_klaviyo_settings`;
+   - the minimum payout of the Payout tab (the minimum commission balance of an affiliate for the monthly payout; a
+     payout sent by hand does not use it): `update_payout_settings`. Its only input is the amount in the shop
+     currency; 0 removes the minimum;
    - the group automation flow: `update_group_automation_flow`;
    - a group: `update_group`, `create_group` or `delete_group`;
    - the commissions of products and collections in a group: `set_product_commissions` or
@@ -49,8 +52,8 @@ effect for this store and what it needs.
 4. **One change for each request.** Make a change only when the user asks for it. When the user asks for changes of
    several tabs, groups or stores, make one preview for each, and each one needs its own click.
 
-The payout settings, the payout methods and the plan do not change from Claude: give the user the Simple Affiliate
-admin for them. If no Confirm card shows, for example in Claude Code in a terminal, the user makes the change in the
+The other payout settings (the payout methods, autopay, PayPal, store credit, the schedule, the payment details and the
+tax settings) and the plan do not change from Claude: give the user the Simple Affiliate admin for them. If no Confirm card shows, for example in Claude Code in a terminal, the user makes the change in the
 Simple Affiliate admin.
 
 ## Design the signup page
