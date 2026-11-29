@@ -1,6 +1,6 @@
 ---
 name: reports
-description: Read the results of a Simple Affiliate program - the Overview page, the Analytics overview, the sales of linked stores, the Sales, Sales (legacy), Products sold, Link tracking and Payouts reports, the performance of affiliates over a period, and what the store owes its affiliates. Use when the user asks how the program or an affiliate performed, for a report, for top affiliates or products, or about payouts and balances owed.
+description: Read Simple Affiliate results, including Overview, Analytics overview, linked store sales, period performance, and balances owed. This skill also reads the Link tracking, Payouts, Products sold, Sales, and Sales (legacy) reports. Use it when the user asks about affiliate or program performance, reports, top affiliates or products, payouts, or balances owed.
 ---
 
 # Read the results of the affiliate program

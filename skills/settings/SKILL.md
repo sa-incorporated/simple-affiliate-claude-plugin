@@ -1,6 +1,6 @@
 ---
 name: settings
-description: Read and change the settings of Simple Affiliate - the Payout, Signup, Referral, Email settings, Email templates, Dashboard, Translations, Integrations (Klaviyo) and Billing tabs, the design of the storefront signup page, the group automation flow, the Order tags and Customer tags flows, the affiliate groups and their product and collection commissions, the linked stores, the headless storefront, the affiliate links of the store menus and test emails. Use when the user asks what a setting is, or asks to change a setting, a group, a commission or the group automation flow.
+description: Read Simple Affiliate settings (including the Billing tab and the Order tags and Customer tags flows), and read or update the Dashboard, Email settings, Email templates, Integrations (Klaviyo), Payout (minimum payout), Referral, Signup, and Translations tabs. This skill also reads and updates the group automation flow, storefront signup page design, affiliate groups, product and collection commissions, linked stores, headless storefront, store menu affiliate links, and test emails. Use it when the user asks what a setting is or wants to update settings, affiliate groups, commissions, or group automation.
 ---
 
 # Read and change the settings
@@ -33,7 +33,8 @@ effect for this store and what it needs.
      payout sent by hand does not use it): `update_payout_settings`. Its only input is the amount in the shop
      currency; 0 removes the minimum;
    - the group automation flow: `update_group_automation_flow`;
-   - a group: `update_group`, `create_group` or `delete_group`;
+   - a group: `update_group`, `create_group` or `delete_group`; the value of its discount (a percent or an amount
+     off, Pro plan): `update_group_discount`;
    - the commissions of products and collections in a group: `set_product_commissions` or
      `remove_product_commissions`;
    - the linked stores: `update_store_link_group_map` or `remove_store_link`;
@@ -86,4 +87,4 @@ To add the affiliate dashboard or the signup page to a menu of the store, such a
 end of the top level of the menu, and the other links stay.
 
 After a change of the email design or of an email text, offer `send_test_email`. The test goes only to the email
-address of the store account, which the card shows, and the store can send 20 tests a day.
+address of the store account, which the card shows, and the store can send 20 tests a day (the emailed CSV template counts as one).

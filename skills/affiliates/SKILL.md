@@ -1,6 +1,6 @@
 ---
 name: affiliates
-description: Look up Simple Affiliate affiliates and referrals, explain why an order was or was not credited to an affiliate, check the setup of the program, prepare a referral assignment, a new affiliate or an invite resend for the merchant to save or send, and approve, reject, suspend or reactivate affiliates behind the staff Confirm. Use when the user asks about an affiliate, a referral, an order's credit, signups that wait for approval, a suspension, adding an affiliate, an invite that an affiliate did not get, or how to do something in Simple Affiliate.
+description: Look up referrals and affiliates, check setup status, and explain order attribution. This skill also prepares new affiliates, referral assignments, and invite resends for staff to save in Simple Affiliate Admin. Once staff confirm in a Confirm card, it can approve, reject, suspend, or reactivate affiliates. Use it when the user asks about a referral, an affiliate, order credit, pending signups, suspensions, missing invites, adding an affiliate, or Simple Affiliate how-to questions.
 ---
 
 # Affiliates, referrals and the setup

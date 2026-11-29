@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Check the Simple Affiliate connection, name the connected Shopify store, and show what to ask. Use when the user has just added Simple Affiliate, asks how to get started or what Simple Affiliate can do here, or when a Simple Affiliate tool is missing or fails because the connector is not connected.
+description: Check the Simple Affiliate connection, display the connected Shopify store's name, and suggest starter prompts. Use this skill when the user newly adds Simple Affiliate, asks how to get started or what the plugin does, or hits a missing or disconnected tool error.
 ---
 
 # Get started with Simple Affiliate
@@ -12,7 +12,7 @@ payouts. The connector acts as the staff member who connected it, on one store o
    - If the Simple Affiliate tools are missing, or the call fails because nobody is signed in, tell the user to
      connect the Simple Affiliate connector, and stop. On claude.ai and in the desktop app, they connect it on the
      plugin's Connectors tab. In Claude Code, they run `/mcp`, choose the Simple Affiliate server and sign in.
-   - Sign-in asks for the store's `myshopify.com` address, then for approval in that store's Shopify admin. The store
+   - Sign-in asks for the store's `myshopify.com` address, then for approval in that store's Shopify Admin. The store
      needs Simple Affiliate installed from the Shopify App Store.
 2. Name the connected store. The server's instructions say which store this connection reached ("Connected to Simple
    Affiliate for the store …"). Say it in one short sentence. If a check of the result has the status action_needed,

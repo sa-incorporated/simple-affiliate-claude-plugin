@@ -1,8 +1,8 @@
 {
   "name": "simple-affiliate",
   "displayName": "Simple Affiliate",
-  "version": "1.2.0",
-  "description": "Run your Simple Affiliate program for Shopify from Claude: see reports, affiliates, referrals and payouts owed, check the setup, and change settings and groups after you confirm.",
+  "version": "1.2.2",
+  "description": "Connect your Shopify store's Simple Affiliate program to Claude. View reports and balances owed, look up affiliates and referrals, and update settings after you confirm.",
   "author": {
     "name": "SA Inc.",
     "url": "https://simple-affiliate.com"
